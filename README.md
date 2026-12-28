@@ -39,6 +39,20 @@ Hago robots, circuitos y juegos, y casi siempre terminan mezclados.<br>
 
 <img src="img/camino.png" alt="2026. 31 de octubre: Gato Mago 1.1. 18 de diciembre: Gato Mago 1.3 con el Modo Historia. 20 de diciembre: TamaFuente. 21 de diciembre: IArgos 0.33. 28 de diciembre: IArgos 0.36." width="100%">
 
+<details>
+<summary><b>Leer el camino como lista</b></summary>
+<br>
+
+| 2026 | |
+|---|---|
+| 31 oct | Gato Mago 1.1, primera versión pública |
+| 18 dic | [Gato Mago 1.3](https://github.com/VanirLicht/VanirLicht.github.io/releases/tag/v1.3), Modo Historia completo |
+| 20 dic | [TamaFuente](https://github.com/VanirLicht/TamaFuente), se publica el código |
+| 21 dic | IArgos 0.33, primera versión pública |
+| 28 dic | [IArgos 0.36](https://github.com/VanirLicht/IArgos/releases/latest), corrige el alto |
+
+</details>
+
 <h3 id="paisajes"><img src="img/t_paisajes.png" alt="Paisajes" width="100%"></h3>
 
 <img src="img/paisajes.png" alt="Seis escenarios de Gato Mago: castillo del lago, cueva de cristal, pantano, cerezos, castillo del cielo y otoño" width="100%">
@@ -48,9 +62,9 @@ Hago robots, circuitos y juegos, y casi siempre terminan mezclados.<br>
 <h3 id="taller"><img src="img/t_taller.png" alt="El taller" width="100%"></h3>
 
 <p align="center">
-<img src="img/h_esp32.png" alt="ESP32" width="150"> <img src="img/h_arduino.png" alt="Arduino" width="150"> <img src="img/h_bluetooth.png" alt="Bluetooth" width="150"> <img src="img/h_platformio.png" alt="PlatformIO" width="150">
-<img src="img/h_kotlin.png" alt="Kotlin" width="150"> <img src="img/h_compose.png" alt="Jetpack Compose" width="150"> <img src="img/h_javascript.png" alt="JavaScript" width="150"> <img src="img/h_canvas.png" alt="Canvas" width="150">
-<img src="img/h_python.png" alt="Python" width="150"> <img src="img/h_mediapipe.png" alt="MediaPipe" width="150"> <img src="img/h_mujoco.png" alt="MuJoCo" width="150"> <img src="img/h_pixel.png" alt="Pixel art" width="150">
+<img src="img/h_esp32.png" alt="ESP32" width="132"> <img src="img/h_arduino.png" alt="Arduino" width="132"> <img src="img/h_bluetooth.png" alt="Bluetooth" width="132"> <img src="img/h_platformio.png" alt="PlatformIO" width="132">
+<img src="img/h_kotlin.png" alt="Kotlin" width="132"> <img src="img/h_compose.png" alt="Jetpack Compose" width="132"> <img src="img/h_javascript.png" alt="JavaScript" width="132"> <img src="img/h_canvas.png" alt="Canvas" width="132">
+<img src="img/h_python.png" alt="Python" width="132"> <img src="img/h_mediapipe.png" alt="MediaPipe" width="132"> <img src="img/h_mujoco.png" alt="MuJoCo" width="132"> <img src="img/h_pixel.png" alt="Pixel art" width="132">
 </p>
 
 <details>
